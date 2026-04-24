@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Durlov's Weather reader | Weather Vision</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scene">
+        <div class="weather-app">
+            <!-- 3D Floating Card -->
+            <div class="glass-card">
+                <div class="card-content">
+                    <!-- App Header with Name -->
+                    <div class="app-header">
+                        <div class="logo-section">
+                            <div class="icon-badge">⛅</div>
+                            <div class="app-name">
+                                <h1>Nimbus<span> by Durlov</span></h1>
+                                <div class="tagline">Weather Intelligence</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Date & Time Section -->
+                    <div class="datetime-section">
+                        <div class="date-card">
+                            <span class="date-icon">📅</span>
+                            <span id="date" class="date-text">--</span>
+                        </div>
+                        <div class="time-card">
+                            <span class="time-icon">⏰</span>
+                            <span id="time" class="time-text">--:--</span>
+                        </div>
+                    </div>
+
+                    <!-- Search Bar -->
+                    <div class="search-wrapper">
+                        <div class="search-box">
+                            <span class="search-icon">🔍</span>
+                            <input type="text" id="city" placeholder="Search city..." autocomplete="off">
+                        </div>
+                        <button onclick="getWeather()">
+                            <span>Get Weather</span>
+                        </button>
+                    </div>
+
+                    <!-- Weather Display -->
+                    <div class="weather-info" id="weatherDisplay">
+                        <div class="weather-main" id="weatherMain" style="display: none;">
+                            <div class="temp-section">
+                                <img id="icon" class="weather-icon" src="" alt="">
+                                <div class="temp-details">
+                                    <h2 id="temperature" class="temp">--°C</h2>
+                                    <p id="description" class="condition">--</p>
+                                </div>
+                            </div>
+
+                            <div class="city-section">
+                                <h3 id="cityName" class="city">--</h3>
+                                <p id="countryCode" class="country">--</p>
+                            </div>
+
+                            <div class="stats-grid">
+                                <div class="stat-item">
+                                    <span class="stat-icon">💧</span>
+                                    <div>
+                                        <p class="stat-label">Humidity</p>
+                                        <p id="humidity" class="stat-value">--%</p>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-icon">🌬️</span>
+                                    <div>
+                                        <p class="stat-label">Wind</p>
+                                        <p id="wind" class="stat-value">-- m/s</p>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-icon">🎯</span>
+                                    <div>
+                                        <p class="stat-label">Pressure</p>
+                                        <p id="pressure" class="stat-value">-- hPa</p>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-icon">👁️</span>
+                                    <div>
+                                        <p class="stat-label">Visibility</p>
+                                        <p id="visibility" class="stat-value">-- km</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Empty State -->
+                        <div class="empty-state" id="emptyState">
+                            <div class="empty-icon">🌤️</div>
+                            <p>Search for a city to see weather</p>
+                        </div>
+                    </div>
+
+                    <!-- Developer Credit with Animation -->
+                    <div class="developer-credit">
+                        <div class="credit-text">
+                            <span class="dev-icon">✨</span>
+                            <span class="dev-name">Developed by <strong>Shaharia Durlov</strong></span>
+                            <span class="dev-icon">✨</span>
+                        </div>
+                        <div class="credit-line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
